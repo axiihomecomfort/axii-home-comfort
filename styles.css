@@ -79,6 +79,15 @@ a {
   gap: 16px;
   flex-wrap: wrap;
 }
+.site-header img,
+.header-inner img,
+.brand img {
+  height: 68px;
+  width: auto;
+  max-height: 68px;
+  max-width: 260px;
+  object-fit: contain;
+}
 
 .brand-logo img {
   height: 118px;
