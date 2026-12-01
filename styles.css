@@ -84,6 +84,7 @@ a {
   height: 118px;
   width: auto;
   max-width: none;
+  max-height: 50%;
   object-fit: contain;
 }
 
