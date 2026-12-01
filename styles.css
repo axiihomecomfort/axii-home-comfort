@@ -81,8 +81,9 @@ a {
 }
 
 .brand-logo img {
-  height: 62px;
+  height: 72px;
   width: auto;
+  max-width: none;
   object-fit: contain;
 }
 
