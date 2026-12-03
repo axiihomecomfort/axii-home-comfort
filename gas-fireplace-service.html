@@ -50,6 +50,59 @@
       margin-bottom: 22px;
     }
 
+    .fireplace-showcase {
+      background: radial-gradient(circle at top left, #1e293b 0%, #0f172a 75%);
+      color: #ffffff;
+      padding: 56px 0;
+    }
+
+    .fireplace-showcase .section-header h2 {
+      color: #ffffff;
+    }
+
+    .fireplace-showcase .section-header p {
+      color: #cbd5e1;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      margin-top: 24px;
+    }
+
+    .showcase-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .showcase-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-caption {
+      padding: 16px 18px 18px;
+    }
+
+    .showcase-caption h3 {
+      color: #ffffff;
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .showcase-caption p {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
     .symptom-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -257,6 +310,42 @@
         Reliable heating, clean flame presentation, and TSSA-compliant safety checks for residential gas fireplaces across <strong>Simcoe County, York Region &amp; the GTA</strong>—including Barrie, Orillia, Innisfil, Bradford, Alliston, Collingwood, Wasaga Beach, Newmarket, Aurora, Vaughan, Markham, Richmond Hill, and Toronto.
       </p>
       <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Fireplace Service</a>
+    </div>
+  </section>
+
+  <!-- Visual Fireplace Showcase -->
+  <section class="fireplace-showcase" id="fireplace-gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2>Gas Fireplace Styles &amp; Installations</h2>
+        <p>Clean flame presentation and reliable residential heating across Simcoe County, York Region &amp; the GTA.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="showcase-card">
+          <img src="/images/Napolean-Fireplace.JPEG" alt="Napoleon gas fireplace installation in a home" loading="lazy" />
+          <div class="showcase-caption">
+            <h3>Napoleon Fireplace</h3>
+            <p>Diagnostics, pilot/ignition repairs, burner cleaning &amp; safety checks.</p>
+          </div>
+        </article>
+
+        <article class="showcase-card">
+          <img src="/images/Majestic-Fireplace.jpg" alt="Majestic gas fireplace heating a living space" loading="lazy" />
+          <div class="showcase-caption">
+            <h3>Majestic Fireplace</h3>
+            <p>Valve, switch/remote troubleshooting, glass care &amp; combustion checks.</p>
+          </div>
+        </article>
+
+        <article class="showcase-card">
+          <img src="/images/Valor-Fireplace.jpg" alt="Valor gas fireplace with warm flame pattern" loading="lazy" />
+          <div class="showcase-caption">
+            <h3>Valor Fireplace</h3>
+            <p>Radiant/convective heat performance, servicing &amp; TSSA safety testing.</p>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
