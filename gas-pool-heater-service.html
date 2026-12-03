@@ -119,13 +119,16 @@
     }
 
     .brand-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 16px;
       margin-top: 20px;
     }
 
     .brand-grid .brand-tile {
+      flex: 1 1 200px;
+      max-width: 240px;
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
@@ -281,7 +284,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://axiihomecomfort.ca/" class="brand-logo" aria-label="AXII Home Comfort Home">
-        <img src="/images/logo.png" alt="AXII Home Comfort - Gas Fireplace &amp; Pool Heater Specialist Logo" />
+        <img src="/images/logo.png" alt="AXII Home Comfort natural gas and propane appliance specialist logo" />
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="https://axiihomecomfort.ca/#services">Services</a>
@@ -318,13 +321,13 @@
 
       <div class="thumb-grid">
         <div class="thumb-tile">
-          <img src="/images/millivolt-pool-heater.jpg" alt="Millivolt natural gas or propane pool heater serviced for maintenance and repair" loading="lazy" />
+          <img src="/images/millivolt-pool-heater.jpg" alt="Millivolt natural gas and propane pool heater serviced for maintenance and repair" loading="lazy" />
           <h3>Millivolt Pool Heaters</h3>
           <p>Millivolt pool heaters rely on a standing pilot flame and thermopile to generate a low-voltage signal that opens the gas valve. Common service issues include weak thermopiles, dirty pilot assemblies, or safety and limit circuit faults.</p>
         </div>
 
         <div class="thumb-tile">
-          <img src="/images/direct-spark-pool-heater.png" alt="Electronic hot surface or direct spark ignition pool heater serviced for maintenance and repair" loading="lazy" />
+          <img src="/images/direct-spark-pool-heater.png" alt="Electronic hot surface and direct spark ignition natural gas and propane pool heater" loading="lazy" />
           <h3>Electronic &amp; Direct-Spark Ignition Pool Heaters</h3>
           <p>Covers both hot surface igniters (common on many Hayward heaters) and direct spark ignition systems (common on Raypak and modern electronic heaters) that ignite gas on demand. We troubleshoot igniters, flame sensors, control boards, gas valves, and safety switches when a heater won't fire or locks out.</p>
         </div>
@@ -405,19 +408,19 @@
 
       <div class="brand-grid">
         <div class="brand-tile">
-          <img src="/images/brands/raypak-logo.png" alt="Raypak pool heater brand logo" loading="lazy" />
+          <img src="/images/brands/raypak-logo.png" alt="Raypak natural gas and propane pool heater brand logo" loading="lazy" />
           <span>Raypak</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/hayward-logo.png" alt="Hayward pool heater brand logo" loading="lazy" />
+          <img src="/images/brands/hayward-logo.png" alt="Hayward natural gas and propane pool heater brand logo" loading="lazy" />
           <span>Hayward</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/pentair-logo.png" alt="Pentair pool heater brand logo" loading="lazy" />
+          <img src="/images/brands/pentair-logo.png" alt="Pentair natural gas and propane pool heater brand logo" loading="lazy" />
           <span>Pentair</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/jandy-logo.png" alt="Jandy pool heater brand logo" loading="lazy" />
+          <img src="/images/brands/jandy-logo.png" alt="Jandy natural gas and propane pool heater brand logo" loading="lazy" />
           <span>Jandy</span>
         </div>
         <div class="brand-tile">

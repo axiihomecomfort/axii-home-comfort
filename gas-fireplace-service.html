@@ -119,36 +119,40 @@
     }
 
     .brand-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 16px;
       margin-top: 20px;
     }
 
-    .brand-tile {
+    .brand-grid .brand-tile {
+      flex: 1 1 200px;
+      max-width: 240px;
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
-      padding: 16px;
+      padding: 18px 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      min-height: 112px;
-      gap: 8px;
+      min-height: 128px;
+      gap: 10px;
     }
 
-    .brand-tile img {
-      max-height: 44px;
-      max-width: 130px;
-      width: auto;
+    .brand-grid .brand-tile img {
+      height: 54px;
+      width: 165px;
+      max-width: 100%;
       object-fit: contain;
+      display: block;
     }
 
-    .brand-tile span {
+    .brand-grid .brand-tile span {
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       color: #0f172a;
     }
 
@@ -280,7 +284,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="https://axiihomecomfort.ca/" class="brand-logo" aria-label="AXII Home Comfort Home">
-        <img src="/images/logo.png" alt="AXII Home Comfort - Gas Fireplace &amp; Pool Heater Specialist Logo" />
+        <img src="/images/logo.png" alt="AXII Home Comfort natural gas and propane appliance specialist logo" />
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="https://axiihomecomfort.ca/#services">Services</a>
@@ -317,13 +321,13 @@
 
       <div class="thumb-grid">
         <div class="thumb-tile">
-          <img src="/images/Majestic-Fireplace.jpg" alt="Millivolt natural gas or propane fireplace serviced for maintenance and repair" loading="lazy" />
+          <img src="/images/Majestic-Fireplace.jpg" alt="Millivolt natural gas and propane fireplace serviced for maintenance and repair" loading="lazy" />
           <h3>Millivolt Fireplaces</h3>
           <p>Millivolt fireplaces use a standing pilot flame and thermopile to generate their own low electrical signal to open the gas valve, often working even during a power outage. Common service issues include weak thermopiles, dirty pilot hoods, or wall switch and remote control faults.</p>
         </div>
 
         <div class="thumb-tile">
-          <img src="/images/Valor-Fireplace.jpg" alt="Spark-ignition natural gas or propane fireplace serviced for maintenance and repair" loading="lazy" />
+          <img src="/images/Valor-Fireplace.jpg" alt="Spark-ignition natural gas and propane fireplace serviced for maintenance and repair" loading="lazy" />
           <h3>Spark-Ignition Fireplaces</h3>
           <p>Spark-ignition (electronic or intermittent pilot) systems use a spark electrode and control module to ignite the pilot or burner on demand rather than keeping a constant standing flame. We troubleshoot ignition modules, igniters, wiring, and gas valves when a unit clicks or won't light.</p>
         </div>
@@ -404,23 +408,23 @@
 
       <div class="brand-grid">
         <div class="brand-tile">
-          <img src="/images/brands/napoleon-logo.png" alt="Napoleon gas fireplace brand logo" loading="lazy" />
+          <img src="/images/brands/napoleon-logo.png" alt="Napoleon natural gas and propane fireplace brand logo" loading="lazy" />
           <span>Napoleon</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/majestic-logo.png" alt="Majestic gas fireplace brand logo" loading="lazy" />
+          <img src="/images/brands/majestic-logo.png" alt="Majestic gas fireplace service brand logo" loading="lazy" />
           <span>Majestic</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/valor-logo.png" alt="Valor gas fireplace brand logo" loading="lazy" />
+          <img src="/images/brands/valor-logo.png" alt="Valor gas fireplace service brand logo" loading="lazy" />
           <span>Valor</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/heat-and-glo-logo.png" alt="Heat &amp; Glo gas fireplace brand logo" loading="lazy" />
+          <img src="/images/brands/heat-and-glo-logo.png" alt="Heat and Glo gas fireplace brand logo" loading="lazy" />
           <span>Heat &amp; Glo</span>
         </div>
         <div class="brand-tile">
-          <img src="/images/brands/hearth-logo.png" alt="Hearth gas fireplace brand logo" loading="lazy" />
+          <img src="/images/brands/hearth-logo.png" alt="Hearth gas fireplace service brand logo" loading="lazy" />
           <span>Hearth</span>
         </div>
         <div class="brand-tile">
@@ -488,7 +492,7 @@
           <ul class="footer-links">
             <li><a href="https://axiihomecomfort.ca/">Home</a></li>
             <li><a href="https://axiihomecomfort.ca/gas-fireplace-service">Gas Fireplace Service</a></li>
-            <li><a href="https://axiihomecomfort.ca/gas-pool-heater-service.html">Pool Heater Service</a></li>
+            <li><a href="https://axiihomecomfort.ca/gas-pool-heater-service">Pool Heater Service</a></li>
             <li><a href="https://axiihomecomfort.ca/red-tag-tankless-gas-leaks.html">Red Tag, Tankless &amp; Gas Leaks</a></li>
           </ul>
         </div>
