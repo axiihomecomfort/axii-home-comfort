@@ -33,6 +33,13 @@ body {
   overflow-x: clip;
 }
 
+/* Prevents the sticky header from covering section headings on anchor jumps */
+section[id],
+.section[id],
+.form-card[id] {
+  scroll-margin-top: 125px;
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -67,7 +74,7 @@ a {
   text-decoration: underline;
 }
 
-/* Header & Nav */
+/* Header & Nav (Desktop / PC Default) */
 .site-header {
   background: #ffffff;
   border-bottom: 1px solid var(--border-subtle);
@@ -515,8 +522,14 @@ a {
   }
 }
 
-/* Single-Line Mobile Header + Sticky Fix */
+/* Mobile-Only Header: Centered Logo + Menu & Request Service Bar Below */
 @media (max-width: 768px) {
+  section[id],
+  .section[id],
+  .form-card[id] {
+    scroll-margin-top: 105px;
+  }
+
   .emergency-bar {
     font-size: 0.75rem;
     padding: 7px 10px;
@@ -530,39 +543,42 @@ a {
   }
 
   .header-inner {
-    flex-direction: row;
-    flex-wrap: nowrap;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    padding: 8px 12px;
-    gap: 10px;
+    justify-content: center;
+    padding: 8px 10px 10px;
+    gap: 8px;
   }
 
   .brand-logo {
-    flex-shrink: 0;
     display: flex;
+    justify-content: center;
     align-items: center;
   }
 
   .brand-logo img {
-    height: 40px;
+    height: 44px;
     width: auto;
   }
 
   .main-nav {
+    width: 100%;
+    display: flex;
     flex-wrap: nowrap;
-    gap: 0;
-    margin-left: auto;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
   }
 
   .main-nav a:not(.btn) {
-    display: none;
+    font-size: 0.72rem;
+    white-space: nowrap;
   }
 
   .main-nav .btn {
-    padding: 8px 12px;
-    font-size: 0.82rem;
-    border-radius: 7px;
+    padding: 6px 9px;
+    font-size: 0.72rem;
+    border-radius: 6px;
     white-space: nowrap;
     flex-shrink: 0;
   }
