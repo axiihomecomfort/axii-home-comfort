@@ -156,26 +156,19 @@
             </div>
           </div>
 
+          <div class="form-group">
+            <label for="customer-address">Street Address *</label>
+            <input type="text" id="customer-address" name="address" required autocomplete="street-address" placeholder="123 Main St" />
+          </div>
+
           <div class="form-row-2">
             <div class="form-group">
               <label for="customer-email">Email Address *</label>
               <input type="email" id="customer-email" name="email" required placeholder="you@example.com" />
             </div>
             <div class="form-group">
-              <label for="customer-city">City / Area *</label>
-              <select id="customer-city" name="city" required>
-                <option value="">Select your city...</option>
-                <option value="Innisfil">Innisfil</option>
-                <option value="Barrie">Barrie</option>
-                <option value="Bradford">Bradford</option>
-                <option value="Newmarket">Newmarket</option>
-                <option value="Vaughan">Vaughan</option>
-                <option value="Thornhill">Thornhill</option>
-                <option value="Maple">Maple</option>
-                <option value="Markham">Markham</option>
-                <option value="Richmond Hill">Richmond Hill</option>
-                <option value="Other GTA">Other Greater Toronto Area</option>
-              </select>
+              <label for="city">City / Town *</label>
+              <input type="text" id="city" name="city" required autocomplete="address-level2" placeholder="e.g., Innisfil, Barrie, Newmarket" />
             </div>
           </div>
 
@@ -356,6 +349,12 @@
         </div>
 
         <div>
-    
           <ul class="footer-links">
-            
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
