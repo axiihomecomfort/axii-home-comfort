@@ -50,57 +50,37 @@
       margin-bottom: 22px;
     }
 
-    .fireplace-showcase {
-      background: radial-gradient(circle at top left, #1e293b 0%, #0f172a 75%);
-      color: #ffffff;
-      padding: 56px 0;
-    }
-
-    .fireplace-showcase .section-header h2 {
-      color: #ffffff;
-    }
-
-    .fireplace-showcase .section-header p {
-      color: #cbd5e1;
-    }
-
-    .showcase-grid {
+    .thumb-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 22px;
-      margin-top: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
     }
 
-    .showcase-card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      overflow: hidden;
+    .thumb-tile {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
     }
 
-    .showcase-card img {
+    .thumb-tile img {
       width: 100%;
-      height: 220px;
+      height: 250px;
       object-fit: cover;
+      border-radius: 8px;
       display: block;
     }
 
-    .showcase-caption {
-      padding: 16px 18px 18px;
-    }
-
-    .showcase-caption h3 {
-      color: #ffffff;
-      font-size: 1.08rem;
-      margin-bottom: 6px;
-    }
-
-    .showcase-caption p {
-      color: #cbd5e1;
-      font-size: 0.92rem;
-      margin: 0;
+    .thumb-tile span {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0f172a;
     }
 
     .symptom-grid {
@@ -313,38 +293,29 @@
     </div>
   </section>
 
-  <!-- Visual Fireplace Showcase -->
-  <section class="fireplace-showcase" id="fireplace-gallery">
+  <!-- Extra-Large Side-by-Side Fireplace Thumbnails -->
+  <section class="section section-alt" id="fireplace-gallery">
     <div class="container">
       <div class="section-header">
-        <h2>Gas Fireplace Styles &amp; Installations</h2>
-        <p>Clean flame presentation and reliable residential heating across Simcoe County, York Region &amp; the GTA.</p>
+        <h2>Gas Fireplace Servicing &amp; Maintenance</h2>
+        <p>Examples of residential gas fireplaces we service across Simcoe County, York Region &amp; the GTA.</p>
       </div>
 
-      <div class="showcase-grid">
-        <article class="showcase-card">
-          <img src="/images/Napolean-Fireplace.JPEG" alt="Napoleon gas fireplace installation in a home" loading="lazy" />
-          <div class="showcase-caption">
-            <h3>Napoleon Fireplace</h3>
-            <p>Diagnostics, pilot/ignition repairs, burner cleaning &amp; safety checks.</p>
-          </div>
-        </article>
+      <div class="thumb-grid">
+        <div class="thumb-tile">
+          <img src="/images/Napolean-Fireplace.JPEG" alt="Napoleon gas fireplace serviced for maintenance and repair" loading="lazy" />
+          <span>Napoleon</span>
+        </div>
 
-        <article class="showcase-card">
-          <img src="/images/Majestic-Fireplace.jpg" alt="Majestic gas fireplace heating a living space" loading="lazy" />
-          <div class="showcase-caption">
-            <h3>Majestic Fireplace</h3>
-            <p>Valve, switch/remote troubleshooting, glass care &amp; combustion checks.</p>
-          </div>
-        </article>
+        <div class="thumb-tile">
+          <img src="/images/Majestic-Fireplace.jpg" alt="Majestic gas fireplace serviced for maintenance and repair" loading="lazy" />
+          <span>Majestic</span>
+        </div>
 
-        <article class="showcase-card">
-          <img src="/images/Valor-Fireplace.jpg" alt="Valor gas fireplace with warm flame pattern" loading="lazy" />
-          <div class="showcase-caption">
-            <h3>Valor Fireplace</h3>
-            <p>Radiant/convective heat performance, servicing &amp; TSSA safety testing.</p>
-          </div>
-        </article>
+        <div class="thumb-tile">
+          <img src="/images/Valor-Fireplace.jpg" alt="Valor gas fireplace serviced for maintenance and repair" loading="lazy" />
+          <span>Valor</span>
+        </div>
       </div>
     </div>
   </section>
