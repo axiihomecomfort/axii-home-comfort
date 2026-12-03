@@ -8,6 +8,34 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://axiihomecomfort.ca/" />
   <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .service-card-link {
+      display: flex;
+      flex-direction: column;
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .service-card-link:hover,
+    .service-card-link:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.12);
+    }
+
+    .service-card-link:hover h3,
+    .service-card-link:focus-visible h3 {
+      color: #ea580c;
+    }
+
+    .service-card-cta {
+      display: inline-block;
+      margin-top: 14px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #ea580c;
+    }
+  </style>
 
   <!-- Structured Data for Search Engines & AI Agents -->
   <script type="application/ld+json">
@@ -231,7 +259,7 @@
 
       <div class="cards-grid">
         <!-- Service 1: Gas Fireplaces -->
-        <article class="service-card">
+        <a href="/gas-fireplace-service.html" class="service-card service-card-link">
           <img src="images/gas-fireplace.jpg" alt="Warm residential gas fireplace living room heating" loading="lazy" />
           <div class="service-card-body">
             <span class="service-tag">Core Specialty</span>
@@ -243,11 +271,12 @@
               <li>Burner cleaning, glass gasket inspection &amp; ember bed refresh</li>
               <li>Carbon monoxide (CO) &amp; combustion safety testing</li>
             </ul>
+            <span class="service-card-cta">Explore Gas Fireplace Details &rarr;</span>
           </div>
-        </article>
+        </a>
 
         <!-- Service 2: Pool Heaters -->
-        <article class="service-card">
+        <a href="/gas-pool-heater-service.html" class="service-card service-card-link">
           <img src="images/pool-heater.jpeg" alt="Residential gas pool heater" loading="lazy" />
           <div class="service-card-body">
             <span class="service-tag">Core Specialty</span>
@@ -259,11 +288,12 @@
               <li>Spring startup safety inspections &amp; gas pressure checks</li>
               <li>Hayward, Pentair, Raypak, Jandy &amp; Sta-Rite service</li>
             </ul>
+            <span class="service-card-cta">Explore Pool Heater Details &rarr;</span>
           </div>
-        </article>
+        </a>
 
         <!-- Service 3: Red Tags, Tankless & Gas Leaks -->
-        <article class="service-card">
+        <a href="/red-tag-tankless-gas-leaks.html" class="service-card service-card-link">
           <img src="images/Technician.png" alt="Licensed gas technician" loading="lazy" />
           <div class="service-card-body">
             <span class="service-tag">Code Compliance &amp; Safety</span>
@@ -275,8 +305,9 @@
               <li>Tankless water heater maintenance, flushing &amp; fault repair</li>
               <li>Complete TSSA B149.1 gas code compliance</li>
             </ul>
+            <span class="service-card-cta">Explore Red Tag, Tankless &amp; Leak Details &rarr;</span>
           </div>
-        </article>
+        </a>
       </div>
     </div>
   </section>
