@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gas Fireplace Maintenance &amp; Repair | AXII Home Comfort | Simcoe County, York Region &amp; GTA</title>
-  <meta name="description" content="TSSA-licensed G2 gas fireplace maintenance and repair across Simcoe County, York Region &amp; the GTA. Pilot lights, thermopiles, gas valves, glass cleaning &amp; CO safety checks." />
+  <meta name="description" content="TSSA-licensed G2 gas fireplace maintenance &amp; repair across Simcoe County, York Region &amp; the GTA. Pilot won't stay lit, igniter clicking, glass cleaning, CO checks &amp; major brands like Napoleon, Majestic, Valor, Heat &amp; Glo and Hearth." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://axiihomecomfort.ca/gas-fireplace-service.html" />
   <link rel="stylesheet" href="/styles.css" />
@@ -12,13 +12,35 @@
     .subpage-hero {
       background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
       color: #ffffff;
-      padding: 52px 0;
+      padding: 44px 0 56px;
+    }
+
+    .breadcrumb-row {
+      margin-bottom: 14px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #93c5fd;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      padding: 4px 0;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     .subpage-hero h1 {
       font-size: clamp(1.9rem, 3.6vw, 2.75rem);
       line-height: 1.15;
       color: #ffffff;
+      margin-top: 12px;
       margin-bottom: 14px;
     }
 
@@ -28,17 +50,71 @@
       margin-bottom: 22px;
     }
 
-    .back-link {
-      display: inline-block;
-      color: #38bdf8;
-      font-weight: 600;
-      font-size: 0.92rem;
-      margin-bottom: 14px;
-      text-decoration: none;
+    .symptom-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
     }
 
-    .back-link:hover {
-      text-decoration: underline;
+    .symptom-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .symptom-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    .symptom-cause {
+      font-size: 0.9rem;
+      color: #9a3412;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .brand-tile {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 112px;
+      gap: 8px;
+    }
+
+    .brand-tile img {
+      max-height: 44px;
+      max-width: 130px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-tile span {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #0f172a;
+    }
+
+    .brand-note {
+      margin-top: 14px;
+      font-size: 0.94rem;
+      color: #475569;
     }
 
     .cta-banner {
@@ -46,7 +122,7 @@
       color: #ffffff;
       border-radius: 12px;
       padding: 28px 32px;
-      margin-top: 32px;
+      margin-top: 36px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -69,7 +145,7 @@
       border-left: 4px solid #ea580c;
       border-radius: 8px;
       padding: 20px 24px;
-      margin-top: 28px;
+      margin-top: 32px;
       color: #1e293b;
     }
 
@@ -90,7 +166,7 @@
         "name": "Gas Fireplace Maintenance and Repair",
         "serviceType": "Gas Fireplace Repair and Maintenance",
         "url": "https://axiihomecomfort.ca/gas-fireplace-service.html",
-        "description": "TSSA-licensed G2 gas fireplace diagnostics, repairs, annual cleaning, and safety inspections for direct-vent, natural draft, and insert fireplaces across Simcoe County, York Region, and the GTA.",
+        "description": "TSSA-licensed G2 gas fireplace diagnostics, repairs, annual cleaning, and safety inspections for direct-vent, gas insert, and natural draft fireplaces across Simcoe County, York Region, and the GTA.",
         "provider": {
           "@type": "HVACBusiness",
           "@id": "https://axiihomecomfort.ca/#business",
@@ -103,6 +179,43 @@
           { "@type": "AdministrativeArea", "name": "York Region" },
           { "@type": "AdministrativeArea", "name": "Greater Toronto Area" }
         ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does my gas fireplace pilot light go out when I let go of the knob or switch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A pilot that goes out after releasing the control knob or turns off shortly after ignition often points to a weak thermocouple or thermopile, a dirty pilot assembly, or improper flame impingement on the sensing tip. A licensed gas technician tests safety circuits and cleans or replaces worn pilot components."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My fireplace igniter is clicking, so why won't the main burner or flame turn on?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Clicking shows the spark circuit is trying to fire, but a clogged burner port, weak millivolt/ignition signal, faulty gas valve, or switch/remote issue can prevent gas flow or main burner ignition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What causes white haze, soot, or black marks on gas fireplace glass?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "White film or soot on the ceramic glass commonly comes from dust and combustion residue buildup, air-to-fuel ratio imbalance, or media/log placement interfering with flame shape. Annual cleaning and safety testing help keep flames clean and glass clear."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which gas fireplace brands does AXII Home Comfort service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We service major residential gas fireplace brands including Napoleon, Majestic, Valor, Heat & Glo, Hearth, and many other makes across Simcoe County, York Region, and the GTA."
+            }
+          }
+        ]
       }
     ]
   }
@@ -112,22 +225,22 @@
 
   <!-- Emergency Top Notice -->
   <div class="emergency-bar">
-    <strong>Standard Appointments:</strong> Please submit the <a href="/#request-service">Service Request Form</a>. &nbsp;|&nbsp;
+    <strong>Standard Appointments:</strong> Please submit the <a href="https://axiihomecomfort.ca/#request-service">Service Request Form</a>. &nbsp;|&nbsp;
     <strong>Same Day Service:</strong> Call or Text <a href="tel:+16479805327">647-980-5327</a> <em>(Text Preferred)</em>. If you smell strong gas indoors, evacuate immediately and call 911 / Enbridge Emergency.
   </div>
 
   <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand-logo" aria-label="AXII Home Comfort Home">
+      <a href="https://axiihomecomfort.ca/" class="brand-logo" aria-label="AXII Home Comfort Home">
         <img src="/images/logo.png" alt="AXII Home Comfort - Gas Fireplace &amp; Pool Heater Specialist Logo" />
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
-        <a href="/#services">Services</a>
-        <a href="/#why-axii">Credentials</a>
-        <a href="/#service-areas">Service Areas</a>
-        <a href="/#faq">FAQ</a>
-        <a href="/#request-service" class="btn btn-primary">Request Service</a>
+        <a href="https://axiihomecomfort.ca/#services">Services</a>
+        <a href="https://axiihomecomfort.ca/#why-axii">Credentials</a>
+        <a href="https://axiihomecomfort.ca/#service-areas">Service Areas</a>
+        <a href="https://axiihomecomfort.ca/#faq">FAQ</a>
+        <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Service</a>
       </nav>
     </div>
   </header>
@@ -135,69 +248,70 @@
   <!-- Hero -->
   <section class="subpage-hero">
     <div class="container">
-      <a href="/#services" class="back-link">&larr; Back to All Services</a>
+      <div class="breadcrumb-row">
+        <a href="https://axiihomecomfort.ca/#services" class="back-link">&larr; Back to All Services</a>
+      </div>
       <div class="trust-pill">TSSA-Licensed G2 Technician &bull; Direct-Vent, Natural Draft &amp; Inserts</div>
       <h1>Gas Fireplace Maintenance &amp; Repair</h1>
       <p class="lead">
-        Reliable heating, clean flame presentation, and safe operation for residential gas fireplaces across <strong>Simcoe County, York Region &amp; the GTA</strong>—including Barrie, Orillia, Innisfil, Bradford, Alliston, Collingwood, Wasaga Beach, Newmarket, Aurora, Vaughan, Markham, Richmond Hill, and Toronto.
+        Reliable heating, clean flame presentation, and TSSA-compliant safety checks for residential gas fireplaces across <strong>Simcoe County, York Region &amp; the GTA</strong>—including Barrie, Orillia, Innisfil, Bradford, Alliston, Collingwood, Wasaga Beach, Newmarket, Aurora, Vaughan, Markham, Richmond Hill, and Toronto.
       </p>
-      <a href="/#request-service" class="btn btn-primary">Request Fireplace Service</a>
+      <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Fireplace Service</a>
     </div>
   </section>
 
-  <!-- Detailed Repair & Maintenance Breakdown -->
+  <!-- Symptom to Cause & Core Service Breakdown -->
   <section class="section" id="fireplace-repairs">
     <div class="container">
       <div class="section-header">
-        <h2>Gas Fireplace Repairs &amp; Troubleshooting</h2>
-        <p>Targeted diagnostics for fireplaces that won't ignite, keep shutting off, or aren't heating properly.</p>
+        <h2>Symptom-to-Cause Troubleshooting &amp; Repairs</h2>
+        <p>What common gas fireplace symptoms often indicate—and how we diagnose and resolve them safely.</p>
       </div>
 
-      <div class="trust-grid">
-        <div class="trust-item">
-          <h3>Pilot &amp; Ignition System Repairs</h3>
-          <p>Troubleshooting and replacing worn ignition components when the pilot won't light or drops out shortly after you release the knob or switch.</p>
-          <ul class="service-list" style="margin-top: 12px;">
-            <li>Thermopile &amp; thermocouple testing and replacement</li>
-            <li>Pilot hood cleaning &amp; flame sensor servicing</li>
-            <li>Spark igniter &amp; intermittent pilot ignition (IPI) faults</li>
-          </ul>
+      <div class="symptom-grid">
+        <div class="symptom-card">
+          <h3>Symptom: Pilot won't stay lit</h3>
+          <div class="symptom-cause">Common Causes: Weak thermocouple/thermopile or dirty pilot hood</div>
+          <p>If the pilot lights while holding the control knob or button in but goes out when released, the safety sensing circuit may not be generating enough steady signal or the pilot assembly needs cleaning/adjustment.</p>
         </div>
 
+        <div class="symptom-card">
+          <h3>Symptom: Igniter clicks, but no flame</h3>
+          <div class="symptom-cause">Common Causes: Clogged burner/pilot ports, valve fault, or ignition circuit issue</div>
+          <p>Sparking means the ignition circuit is trying to fire, while gas supply, electrode spacing, gas valve operation, or control module signals may need testing and repair.</p>
+        </div>
+
+        <div class="symptom-card">
+          <h3>Symptom: Wall switch or remote doesn't respond</h3>
+          <div class="symptom-cause">Common Causes: Faulty switch/remote, receiver, wiring, or gas valve</div>
+          <p>We trace millivolt or low-voltage control circuits, switches, remotes, and valve connections to restore dependable on/off operation.</p>
+        </div>
+
+        <div class="symptom-card">
+          <h3>Symptom: White film, haze, or soot on glass</h3>
+          <div class="symptom-cause">Common Causes: Combustion residue, air-shutter/log setup, or overdue cleaning</div>
+          <p>Dust, seasonal buildup, or log/media placement can leave haze or dark deposits on ceramic glass. Annual cleaning, media checks, and safety testing restore clear viewing and safe burning.</p>
+        </div>
+      </div>
+
+      <div class="trust-grid" style="margin-top: 28px;">
         <div class="trust-item">
-          <h3>Gas Valves, Switches &amp; Modules</h3>
-          <p>Pinpointing electrical and gas-control faults so your fireplace responds consistently to wall switches, remotes, or thermostats.</p>
+          <h3>Pilot, Ignition &amp; Valve Repairs</h3>
+          <p>Targeted diagnostics and repairs for direct-vent, natural draft, and insert fireplaces.</p>
           <ul class="service-list" style="margin-top: 12px;">
-            <li>Gas valve &amp; control module diagnostics</li>
-            <li>Millivolt, wall switch &amp; remote receiver checks</li>
+            <li>Thermopile, thermocouple &amp; igniter repairs/replacements</li>
+            <li>Gas valve, control module, wall switch &amp; remote troubleshooting</li>
             <li>Inlet &amp; manifold gas pressure verification</li>
           </ul>
         </div>
-      </div>
 
-      <div class="section-header" style="margin-top: 48px;">
-        <h2>Annual Maintenance &amp; Cleaning</h2>
-        <p>Preventive servicing before winter heating season keeps your glass clear, flames healthy, and parts lasting longer.</p>
-      </div>
-
-      <div class="trust-grid">
         <div class="trust-item">
-          <h3>Burner, Glass &amp; Ember Care</h3>
-          <p>Routine cleaning removes dust, soot, and residue that dull flame appearance or leave haze on fireplace glass.</p>
+          <h3>Annual Cleaning &amp; Safety Checks</h3>
+          <p>Preventive servicing before winter heating season keeps your glass clear and parts lasting longer.</p>
           <ul class="service-list" style="margin-top: 12px;">
-            <li>Burner port &amp; pilot assembly cleaning</li>
+            <li>Burner &amp; pilot cleaning plus ember/media refresh</li>
             <li>Ceramic glass cleaning &amp; gasket inspection</li>
-            <li>Log set positioning &amp; glowing ember refresh</li>
-          </ul>
-        </div>
-
-        <div class="trust-item">
-          <h3>Safety &amp; Combustion Checks</h3>
-          <p>Every service visit includes thorough safety verification in line with TSSA B149.1 gas code requirements.</p>
-          <ul class="service-list" style="margin-top: 12px;">
             <li>Carbon monoxide (CO) &amp; combustion safety testing</li>
-            <li>Venting &amp; termination visual inspection</li>
-            <li>Safe shutdown &amp; startup operation check</li>
           </ul>
         </div>
       </div>
@@ -206,13 +320,80 @@
         <h3>Important Safety Notice</h3>
         <p>If you smell a strong odour of natural gas or propane indoors, do not operate light switches, appliances, or phones inside the home. Evacuate everyone immediately, move to a safe distance outside, and call <strong>911</strong> and the <strong>Enbridge Gas Emergency Line (1-866-763-5427)</strong>. Once the gas supply is safely secured, contact AXII Home Comfort for licensed repair or red tag clearance.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- Brands Serviced -->
+  <section class="section section-alt" id="fireplace-brands">
+    <div class="container">
+      <div class="section-header">
+        <h2>Gas Fireplace Brands We Service</h2>
+        <p>We service leading residential gas fireplace brands across Simcoe County, York Region, and the GTA.</p>
+      </div>
+
+      <div class="brand-grid">
+        <div class="brand-tile">
+          <img src="/images/brands/napoleon-logo.png" alt="Napoleon gas fireplace brand logo" loading="lazy" />
+          <span>Napoleon</span>
+        </div>
+        <div class="brand-tile">
+          <img src="/images/brands/majestic-logo.png" alt="Majestic gas fireplace brand logo" loading="lazy" />
+          <span>Majestic</span>
+        </div>
+        <div class="brand-tile">
+          <img src="/images/brands/valor-logo.png" alt="Valor gas fireplace brand logo" loading="lazy" />
+          <span>Valor</span>
+        </div>
+        <div class="brand-tile">
+          <img src="/images/brands/heat-and-glo-logo.png" alt="Heat &amp; Glo gas fireplace brand logo" loading="lazy" />
+          <span>Heat &amp; Glo</span>
+        </div>
+        <div class="brand-tile">
+          <img src="/images/brands/hearth-logo.png" alt="Hearth gas fireplace brand logo" loading="lazy" />
+          <span>Hearth</span>
+        </div>
+        <div class="brand-tile">
+          <span>&amp; Many More</span>
+        </div>
+      </div>
+
+      <p class="brand-note">Have a different brand or model? Include it in the <a href="https://axiihomecomfort.ca/#request-service">Service Request Form</a> and we'll confirm service details.</p>
 
       <div class="cta-banner">
         <div>
-          <h3>Ready to Book Fireplace Repair or Maintenance?</h3>
+          <h3>Ready to Book Fireplace Repair or Annual Maintenance?</h3>
           <p>Submit the online Service Request Form for standard bookings, or call/text <strong>647-980-5327</strong> <em>(Text Preferred)</em> for same-day service.</p>
         </div>
-        <a href="/#request-service" class="btn btn-primary">Request Service Online</a>
+        <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Service Online</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fireplace FAQ Section -->
+  <section class="section" id="fireplace-faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>Gas Fireplace Frequently Asked Questions</h2>
+        <p>Answers to common fireplace symptoms, maintenance timing, and booking.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Why does my gas fireplace pilot go out when I let go of the knob or switch?</h3>
+          <p>Most often, the thermocouple or thermopile isn't generating enough steady voltage to hold the safety valve open, or the pilot flame isn't heating the sensor tip properly due to dirt or draft issues. Cleaning or replacing the worn pilot/sensing component typically resolves this.</p>
+        </div>
+        <div class="faq-item">
+          <h3>My fireplace igniter is clicking, so why won't the main burner light?</h3>
+          <p>Clicking means the spark ignition circuit is trying to light the unit, while blocked burner/pilot ports, a weak signal, a switch/remote issue, or a gas valve problem can stop the burner from lighting safely.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What causes white film, haze, or soot on the fireplace glass?</h3>
+          <p>Seasonal dust, combustion residue, improper log/media placement, or burner/air-shutter adjustment can leave film or soot on the ceramic glass. Annual servicing includes glass cleaning, burner/media checks, and combustion/CO safety verification.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you service Napoleon, Majestic, Valor, Heat &amp; Glo, Hearth, and other brands?</h3>
+          <p>Yes—we service Napoleon, Majestic, Valor, Heat &amp; Glo, Hearth, and many other residential gas fireplace brands across Simcoe County, York Region, and the GTA.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -228,16 +409,16 @@
           </p>
           <p style="font-size: 0.9rem; color: #fde047;">
             <strong>Same-Day Service (Text Preferred):</strong> <a href="tel:+16479805327" style="color: #fde047;">647-980-5327</a><br />
-            <strong>For Bookings:</strong> <a href="/#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
+            <strong>For Bookings:</strong> <a href="https://axiihomecomfort.ca/#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
           </p>
         </div>
 
         <div>
           <ul class="footer-links">
-            <li><a href="/">Home</a></li>
-            <li><a href="/gas-fireplace-service.html">Gas Fireplace Service</a></li>
-            <li><a href="/gas-pool-heater-service.html">Pool Heater Service</a></li>
-            <li><a href="/red-tag-tankless-gas-leaks.html">Red Tag, Tankless &amp; Gas Leaks</a></li>
+            <li><a href="https://axiihomecomfort.ca/">Home</a></li>
+            <li><a href="https://axiihomecomfort.ca/gas-fireplace-service">Gas Fireplace Service</a></li>
+            <li><a href="https://axiihomecomfort.ca/gas-pool-heater-service.html">Pool Heater Service</a></li>
+            <li><a href="https://axiihomecomfort.ca/red-tag-tankless-gas-leaks.html">Red Tag, Tankless &amp; Gas Leaks</a></li>
           </ul>
         </div>
       </div>
