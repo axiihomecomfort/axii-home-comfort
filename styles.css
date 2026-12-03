@@ -522,12 +522,12 @@ a {
   }
 }
 
-/* Mobile-Only Header: Centered Logo + Menu & Request Service Bar Below */
+/* Mobile-Only Header: Larger Centered Logo + Menu & Request Service Bar Below */
 @media (max-width: 768px) {
   section[id],
   .section[id],
   .form-card[id] {
-    scroll-margin-top: 105px;
+    scroll-margin-top: 118px;
   }
 
   .emergency-bar {
@@ -557,7 +557,7 @@ a {
   }
 
   .brand-logo img {
-    height: 44px;
+    height: 56px;
     width: auto;
   }
 
