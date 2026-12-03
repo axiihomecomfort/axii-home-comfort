@@ -120,35 +120,36 @@
 
     .brand-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 16px;
       margin-top: 20px;
     }
 
-    .brand-tile {
+    .brand-grid .brand-tile {
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
-      padding: 16px;
+      padding: 18px 16px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      min-height: 112px;
-      gap: 8px;
+      min-height: 128px;
+      gap: 10px;
     }
 
-    .brand-tile img {
-      max-height: 44px;
-      max-width: 130px;
-      width: auto;
+    .brand-grid .brand-tile img {
+      height: 54px;
+      width: 165px;
+      max-width: 100%;
       object-fit: contain;
+      display: block;
     }
 
-    .brand-tile span {
+    .brand-grid .brand-tile span {
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       color: #0f172a;
     }
 
@@ -484,7 +485,7 @@
           <ul class="footer-links">
             <li><a href="https://axiihomecomfort.ca/">Home</a></li>
             <li><a href="https://axiihomecomfort.ca/gas-fireplace-service">Gas Fireplace Service</a></li>
-            <li><a href="https://axiihomecomfort.ca/gas-pool-heater-service.html">Pool Heater Service</a></li>
+            <li><a href="https://axiihomecomfort.ca/gas-pool-heater-service">Pool Heater Service</a></li>
             <li><a href="https://axiihomecomfort.ca/red-tag-tankless-gas-leaks.html">Red Tag, Tankless &amp; Gas Leaks</a></li>
           </ul>
         </div>
