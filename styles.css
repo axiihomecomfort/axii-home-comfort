@@ -26,6 +26,11 @@ html {
   color: var(--text-dark);
   background-color: #ffffff;
   line-height: 1.6;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
 }
 
 img {
@@ -68,7 +73,8 @@ a {
   border-bottom: 1px solid var(--border-subtle);
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 1000;
+  width: 100%;
 }
 
 .header-inner {
@@ -509,7 +515,7 @@ a {
   }
 }
 
-/* Single-Line Mobile Header */
+/* Single-Line Mobile Header + Sticky Fix */
 @media (max-width: 768px) {
   .emergency-bar {
     font-size: 0.75rem;
@@ -517,36 +523,46 @@ a {
     line-height: 1.35;
   }
 
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
   .header-inner {
+    flex-direction: row;
     flex-wrap: nowrap;
-    padding: 8px 10px;
-    gap: 6px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    gap: 10px;
   }
 
   .brand-logo {
     flex-shrink: 0;
+    display: flex;
+    align-items: center;
   }
 
   .brand-logo img {
-    height: 36px;
+    height: 40px;
     width: auto;
   }
 
   .main-nav {
     flex-wrap: nowrap;
-    gap: 7px;
-    min-width: 0;
+    gap: 0;
+    margin-left: auto;
   }
 
   .main-nav a:not(.btn) {
-    font-size: 0.72rem;
-    white-space: nowrap;
+    display: none;
   }
 
   .main-nav .btn {
-    padding: 6px 8px;
-    font-size: 0.72rem;
-    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    border-radius: 7px;
     white-space: nowrap;
     flex-shrink: 0;
   }
