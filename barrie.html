@@ -11,21 +11,13 @@
   <style>
     .service-card {
       position: relative;
-      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .service-card:hover,
-    .service-card:focus-within {
-      border-color: #d97706;
-      background-color: #fffbeb;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
-    }
-
+    .service-card:hover .service-card-body h3,
+    .service-card:focus-within .service-card-body h3,
     .service-card:hover .service-link,
     .service-card:focus-within .service-link {
-      color: #b45309;
-      text-decoration: underline;
+      color: #d97706;
     }
 
     .service-card .service-link::after {
@@ -144,11 +136,11 @@
       </a>
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="https://axiihomecomfort.ca/">Home</a>
-        <a href="https://axiihomecomfort.ca/barrie#services">Services</a>
-        <a href="https://axiihomecomfort.ca/barrie#why-axii">Credentials</a>
-        <a href="https://axiihomecomfort.ca/barrie#service-areas">Service Areas</a>
-        <a href="https://axiihomecomfort.ca/barrie#faq">FAQ</a>
-        <a href="https://axiihomecomfort.ca/barrie#request-service" class="btn btn-primary">Request Service</a>
+        <a href="#services">Services</a>
+        <a href="#why-axii">Credentials</a>
+        <a href="#service-areas">Service Areas</a>
+        <a href="#faq">FAQ</a>
+        <a href="#request-service" class="btn btn-primary">Request Service</a>
       </nav>
     </div>
   </header>
@@ -399,7 +391,7 @@
           </p>
           <p style="font-size: 0.9rem; color: #fde047;">
             <strong>Same-Day Service (Text Preferred):</strong> <a href="tel:+16479805327" style="color: #fde047;">647-980-5327</a><br />
-            <strong>For Bookings:</strong> <a href="https://axiihomecomfort.ca/barrie#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
+            <strong>For Bookings:</strong> <a href="#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
           </p>
         </div>
 
