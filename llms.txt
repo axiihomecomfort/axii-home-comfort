@@ -1,27 +1,54 @@
 # AXII Home Comfort
 
-> TSSA-Licensed G2 Gas Technician and Fully Insured Residential HVAC Contractor specializing in Gas Fireplace Maintenance & Repair, Pool Heater Repair, Enbridge Red Tag Clearances, Tankless Water Heaters, and Gas Leak Repairs across Innisfil, Barrie, and the Greater Toronto Area (Ontario, Canada).
+> TSSA-Licensed G2 Gas Technician and Fully Insured Residential Heating Contractor specializing in Gas Fireplace Maintenance & Repair, Gas Pool Heater Service & Repair, Enbridge Red Tag Clearances, Tankless Water Heaters, and Gas Leak Repairs across Simcoe County, York Region, and the Greater Toronto Area (Ontario, Canada).
 
 ## Core Services
-- **Gas Fireplace Maintenance & Repair:** Annual safety tune-ups, pilot light and thermocouple/thermopile repair, gas valve diagnostics, igniter replacement, burner cleaning, and carbon monoxide testing.
-- **Gas Pool Heater Service & Repair:** Diagnostics and repair for natural gas and propane pool heaters (Hayward, Pentair, Raypak, Jandy, Sta-Rite), ignition failures, pressure switches, and thermal regulators.
-- **Enbridge Red Tag Clearances:** Inspection, code-compliant repair, pressure testing, and clearance of Enbridge Gas Type A and Type B red tags.
-- **Tankless Water Heater Service:** Maintenance, descaling/flushing, ignition and sensor diagnostics, and repair.
-- **Gas Leak Detection & Repair:** Residential gas piping leak detection, pressure testing, and B149.1 compliant repairs.
+- **Gas Fireplace Maintenance & Repair:** Annual safety tune-ups, pilot light, thermopile, thermocouple, and igniter repairs, gas valve, control module, and wall switch troubleshooting, burner cleaning, glass gasket inspection, ember bed refresh, and carbon monoxide (CO) and combustion safety testing.
+- **Gas Pool Heater Service & Repair:** Diagnostics and repair for natural gas and propane pool heaters (Hayward, Pentair, Raypak, Jandy, Sta-Rite), ignition failures, pressure switches, thermal regulators, header, manifold, and heat exchanger diagnostics, gas pressure checks, and spring startup safety inspections.
+- **Enbridge Red Tag Clearances:** Inspection, TSSA B149.1 code-compliant repair, pressure testing, and clearance of Enbridge Gas Type A and Type B red tags.
+- **Tankless Water Heater Service:** Maintenance, descaling/flushing, ignition and sensor diagnostics, and fault repair.
+- **Gas Leak Detection & Repair:** Residential gas piping leak detection, pressure testing, and B149.1 code-compliant pipe repairs.
 
 ## Booking & Contact Policy
-- **Preferred Booking Method (Non-Emergency):** Customers should submit the online Service Request Form at https://axiihomecomfort.ca/#request-service for prompt follow-up via text or email.
-- **Emergency Contact Only:** 647-980-5327 (Call or Text; text preferred). Reserved strictly for emergencies.
+- **Standard Appointments (Preferred):** Submit the online Service Request Form at https://axiihomecomfort.ca/#request-service for prompt follow-up via text or email.
+- **Same-Day Service:** Call or Text 647-980-5327 (text preferred).
+- **Gas Leak / Safety Emergency:** If you smell a strong odour of natural gas or propane indoors, do not use light switches, phones, or open flames inside the house. Evacuate everyone immediately, move to a safe distance outside, and call 911 and the Enbridge Gas Emergency Line (1-866-763-5427). Do not call or text AXII Home Comfort first during an active indoor gas emergency.
 - **Email:** axiiagent@gmail.com
 
-## Service Areas (Ontario, Canada)
-- [Innisfil](https://axiihomecomfort.ca/innisfil.html)
+## Simcoe County Service Areas
 - [Barrie](https://axiihomecomfort.ca/barrie.html)
-- [Bradford](https://axiihomecomfort.ca/bradford.html)
-- [Newmarket](https://axiihomecomfort.ca/newmarket.html)
-- [Vaughan](https://axiihomecomfort.ca/vaughan.html)
-- [Thornhill](https://axiihomecomfort.ca/thornhill.html)
-- [Maple](https://axiihomecomfort.ca/maple.html)
+- [Orillia](https://axiihomecomfort.ca/orillia.html)
+- [Innisfil](https://axiihomecomfort.ca/innisfil.html)
+- [Bradford West Gwillimbury](https://axiihomecomfort.ca/bradford.html)
+- [Alliston](https://axiihomecomfort.ca/alliston.html)
+- [Collingwood](https://axiihomecomfort.ca/collingwood.html)
+- [Wasaga Beach](https://axiihomecomfort.ca/wasaga-beach.html)
+- [Clearview](https://axiihomecomfort.ca/clearview.html)
+- [Essa](https://axiihomecomfort.ca/essa.html)
+- [Oro-Medonte](https://axiihomecomfort.ca/oro-medonte.html)
+- [Springwater](https://axiihomecomfort.ca/springwater.html)
+- [Tiny](https://axiihomecomfort.ca/tiny.html)
+
+## York Region Service Areas
+- [Aurora](https://axiihomecomfort.ca/aurora.html)
+- [East Gwillimbury](https://axiihomecomfort.ca/east-gwillimbury.html)
+- [King](https://axiihomecomfort.ca/king.html)
 - [Markham](https://axiihomecomfort.ca/markham.html)
+- [Newmarket](https://axiihomecomfort.ca/newmarket.html)
 - [Richmond Hill](https://axiihomecomfort.ca/richmond-hill.html)
-- [Greater Toronto Area (GTA)](https://axiihomecomfort.ca/greater-toronto-area.html)
+- [Vaughan](https://axiihomecomfort.ca/vaughan.html)
+- [Whitchurch-Stouffville](https://axiihomecomfort.ca/whitchurch-stouffville.html)
+
+## GTA Service Areas
+- [Toronto](https://axiihomecomfort.ca/toronto.html)
+- [Mississauga](https://axiihomecomfort.ca/mississauga.html)
+- [Brampton](https://axiihomecomfort.ca/brampton.html)
+- [Caledon](https://axiihomecomfort.ca/caledon.html)
+- [Oakville](https://axiihomecomfort.ca/oakville.html)
+- [Burlington](https://axiihomecomfort.ca/burlington.html)
+- [Milton](https://axiihomecomfort.ca/milton.html)
+- [Halton Hills](https://axiihomecomfort.ca/halton-hills.html)
+- [Pickering](https://axiihomecomfort.ca/pickering.html)
+- [Ajax](https://axiihomecomfort.ca/ajax.html)
+- [Whitby](https://axiihomecomfort.ca/whitby.html)
+- [Oshawa](https://axiihomecomfort.ca/oshawa.html)
