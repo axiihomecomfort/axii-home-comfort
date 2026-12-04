@@ -60,16 +60,17 @@ a {
 
 /* Emergency Top Banner */
 .emergency-bar {
-  background: linear-gradient(90deg, #7c2d12, #9a3412, #0e7490);
-  color: #ffffff;
+  background: #1e293b;
+  color: #f8fafc;
   font-size: 0.9rem;
   padding: 10px 16px;
   text-align: center;
   font-weight: 500;
+  border-bottom: 1px solid #334155;
 }
 
 .emergency-bar a {
-  color: #fde047;
+  color: #fbbf24;
   font-weight: 700;
   text-decoration: underline;
 }
