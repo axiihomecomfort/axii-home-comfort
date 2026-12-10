@@ -3,369 +3,369 @@
   <!-- Homepage -->
   <url>
     <loc>https://axiihomecomfort.ca/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Core Service Pages -->
   <url>
-    <loc>https://axiihomecomfort.ca/gas-fireplace-service.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/gas-fireplace-service</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/gas-pool-heater-service.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/gas-pool-heater-service</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leaks.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leaks</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Simcoe County Service Areas -->
   <url>
-    <loc>https://axiihomecomfort.ca/barrie.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/barrie</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-barrie</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-barrie</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-barrie</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/orillia.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/orillia</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/innisfil.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/innisfil</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-innisfil</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-innisfil</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-innisfil</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/bradford.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/bradford</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-bradford</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-bradford</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-bradford</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/alliston.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/alliston</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/collingwood.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/collingwood</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/wasaga-beach.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/wasaga-beach</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/clearview.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/clearview</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/essa.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/essa</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/oro-medonte.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/oro-medonte</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/springwater.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/springwater</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/tiny.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/tiny</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- York Region Service Areas -->
   <url>
-    <loc>https://axiihomecomfort.ca/aurora.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/aurora</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-aurora</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-aurora</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-aurora</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/east-gwillimbury.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/east-gwillimbury</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-east-gwillimbury</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-east-gwillimbury</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-east-gwillimbury</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/king.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/king</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/markham.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/markham</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-markham</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-markham</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-markham</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/newmarket.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/newmarket</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-newmarket</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-newmarket</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-newmarket</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/richmond-hill.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://axiihomecomfort.ca/richmond-hill</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/gas-fireplace-repair-richmond-hill</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/pool-heater-repair-richmond-hill</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://axiihomecomfort.ca/red-tag-tankless-gas-leak-richmond-hill</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/vaughan.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/vaughan</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/whitchurch-stouffville.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/whitchurch-stouffville</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- GTA Service Areas -->
   <url>
-    <loc>https://axiihomecomfort.ca/toronto.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/toronto</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/mississauga.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/mississauga</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/brampton.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/brampton</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/caledon.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/caledon</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/oakville.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/oakville</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/burlington.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/burlington</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/milton.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/milton</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/halton-hills.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/halton-hills</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/pickering.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/pickering</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/ajax.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/ajax</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/whitby.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://axiihomecomfort.ca/whitby</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://axiihomecomfort.ca/oshawa.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://axiihomecomfort.ca/oshawa</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
