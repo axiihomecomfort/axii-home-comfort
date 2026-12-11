@@ -278,7 +278,7 @@
 
   <!-- Emergency Top Notice -->
   <div class="emergency-bar">
-    <strong>Standard Appointments:</strong> Please submit the <a href="https://axiihomecomfort.ca/#request-service">Service Request Form</a>. &nbsp;|&nbsp;
+    <strong>Standard Appointments:</strong> Please submit the <a href="#request-service">Service Request Form</a>. &nbsp;|&nbsp;
     <strong>Same Day Service:</strong> Call or Text <a href="tel:+16479805327">647-980-5327</a> <em>(Text Preferred)</em>. If you smell strong gas indoors, evacuate immediately and call 911 / Enbridge Emergency or your propane supplier.
   </div>
 
@@ -293,24 +293,86 @@
         <a href="https://axiihomecomfort.ca/#why-axii">Credentials</a>
         <a href="https://axiihomecomfort.ca/bradford">Bradford Hub</a>
         <a href="https://axiihomecomfort.ca/#faq">FAQ</a>
-        <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Service</a>
+        <a href="#request-service" class="btn btn-primary">Request Service</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero -->
+  <!-- Hero + Inline Service Request Form -->
   <section class="subpage-hero">
-    <div class="container">
-      <div class="breadcrumb-row">
-        <a href="https://axiihomecomfort.ca/bradford" class="back-link">&larr; Back to Bradford Service Hub</a>
-        <a href="https://axiihomecomfort.ca/#services" class="back-link">All Services</a>
+    <div class="container hero-grid">
+      <div>
+        <div class="breadcrumb-row">
+          <a href="https://axiihomecomfort.ca/bradford" class="back-link">&larr; Back to Bradford Service Hub</a>
+          <a href="https://axiihomecomfort.ca/#services" class="back-link">All Services</a>
+        </div>
+        <div class="trust-pill">TSSA-Licensed G2 Technician &bull; Bradford, ON &bull; Natural Gas &amp; Propane</div>
+        <h1>Gas Fireplace Repair Bradford</h1>
+        <p class="lead">
+          Reliable heating, clean flame presentation, and TSSA-compliant safety checks for <strong>Gas Fireplace Repair Bradford</strong> homeowners across <strong>Bond Head, Summerlyn, Green Valley, and West Park</strong>—servicing natural gas and propane direct-vent, natural draft, and insert units for cold Simcoe County winters.
+        </p>
+        <a href="#request-service" class="btn btn-primary">Request Bradford Fireplace Service</a>
       </div>
-      <div class="trust-pill">TSSA-Licensed G2 Technician &bull; Bradford, ON &bull; Natural Gas &amp; Propane</div>
-      <h1>Gas Fireplace Repair Bradford</h1>
-      <p class="lead">
-        Reliable heating, clean flame presentation, and TSSA-compliant safety checks for <strong>Gas Fireplace Repair Bradford</strong> homeowners across <strong>Bond Head, Summerlyn, Green Valley, and West Park</strong>—servicing natural gas and propane direct-vent, natural draft, and insert units for cold Simcoe County winters.
-      </p>
-      <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Bradford Fireplace Service</a>
+
+      <!-- Netlify Service Request Form -->
+      <div class="form-card" id="request-service">
+        <h2>Request Bradford Fireplace Service</h2>
+        <p class="form-sub">Fill out your details below and we will follow up promptly by text or email to confirm your appointment.</p>
+
+        <form name="service-request" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="service-request" />
+          <p class="hidden-honeypot">
+            <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
+          </p>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="customer-name">Full Name *</label>
+              <input type="text" id="customer-name" name="name" required placeholder="Jane Smith" />
+            </div>
+            <div class="form-group">
+              <label for="customer-phone">Mobile Phone (for Text Follow-Up) *</label>
+              <input type="tel" id="customer-phone" name="phone" required placeholder="(647) 555-0199" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-address">Street Address *</label>
+            <input type="text" id="customer-address" name="address" required autocomplete="street-address" placeholder="123 Main St" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="customer-email">Email Address *</label>
+              <input type="email" id="customer-email" name="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="city">City / Town *</label>
+              <input type="text" id="city" name="city" value="Bradford" required autocomplete="address-level2" placeholder="e.g., Bond Head, Summerlyn, Green Valley" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="service-needed">Service Needed *</label>
+            <select id="service-needed" name="service" required>
+              <option value="">Choose equipment / service...</option>
+              <option value="Gas Fireplace Repair / Maintenance" selected>Gas Fireplace Repair or Annual Maintenance</option>
+              <option value="Pool Heater Repair / Maintenance">Pool Heater Repair or Service</option>
+              <option value="Enbridge Red Tag Clearance">Enbridge Red Tag Clearance</option>
+              <option value="Tankless Water Heater Service">Tankless Water Heater Service / Descaling</option>
+              <option value="Gas Leak Repair / Piping">Gas Leak Repair / Gas Line Issue</option>
+              <option value="Other Gas / HVAC Service">Other Residential Gas / HVAC Service</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="issue-details">Describe the Issue or Equipment Brand/Model</label>
+            <textarea id="issue-details" name="details" rows="3" placeholder="e.g., Napoleon fireplace pilot won't stay lit or igniter clicking in Bradford..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Request Bradford Fireplace Service</button>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -435,14 +497,14 @@
         </div>
       </div>
 
-      <p class="brand-note">Have a different brand, model, or fuel setup in Bradford? Include it in the <a href="https://axiihomecomfort.ca/#request-service">Service Request Form</a> and we'll confirm service details.</p>
+      <p class="brand-note">Have a different brand, model, or fuel setup in Bradford? Include it in the <a href="#request-service">Service Request Form</a> and we'll confirm service details.</p>
 
       <div class="cta-banner">
         <div>
           <h3>Ready to Book Gas Fireplace Repair in Bradford?</h3>
-          <p>Submit the online <a href="https://axiihomecomfort.ca/#request-service">Service Request Form</a> for standard bookings, or call/text <a href="tel:+16479805327">647-980-5327</a> <em>(Text Preferred)</em> for same-day Bradford service.</p>
+          <p>Submit the online <a href="#request-service">Service Request Form</a> for standard bookings, or call/text <a href="tel:+16479805327">647-980-5327</a> <em>(Text Preferred)</em> for same-day Bradford service.</p>
         </div>
-        <a href="https://axiihomecomfort.ca/#request-service" class="btn btn-primary">Request Service Online</a>
+        <a href="#request-service" class="btn btn-primary">Request Bradford Fireplace Service</a>
       </div>
     </div>
   </section>
@@ -487,7 +549,7 @@
           </p>
           <p style="font-size: 0.9rem; color: #fde047;">
             <strong>Same-Day Service (Text Preferred):</strong> <a href="tel:+16479805327" style="color: #fde047;">647-980-5327</a><br />
-            <strong>For Bookings:</strong> <a href="https://axiihomecomfort.ca/#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
+            <strong>For Bookings:</strong> <a href="#request-service" style="color: #38bdf8;">Use Online Service Request Form</a>
           </p>
         </div>
 
