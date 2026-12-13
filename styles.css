@@ -366,16 +366,17 @@ a {
 .service-card-body {
   padding: 24px;
   flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
-.service-tag {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--fire-orange);
-  margin-bottom: 8px;
+/* Keep the card link/CTA at the same distance below the bullets and
+   aligned along the bottom edge of every card in a row. */
+.service-card-body > .service-link,
+.service-card-body > .service-card-cta {
+  margin-top: auto;
+  padding-top: 14px;
+  align-self: flex-start;
 }
 
 .service-card h3 {
