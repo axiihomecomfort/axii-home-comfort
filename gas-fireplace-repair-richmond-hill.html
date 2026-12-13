@@ -1,44 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WL64TZPB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
-  <!-- Event snippet for Click to call conversion page -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag !== 'function') {
-      window.gtag = function(){dataLayer.push(arguments);};
-    }
-    function gtag_report_conversion(url) {
-      var done = false;
-      var callback = function () {
-        if (done) { return; }
-        done = true;
-        if (typeof(url) != 'undefined') {
-          window.location = url;
-        }
-      };
-      gtag('event', 'conversion', {
-          'send_to': 'AW-18610473664/8dTACNier8sdEMCVlapF',
-          'value': 1.0,
-          'currency': 'CAD',
-          'event_callback': callback
-      });
-      // Fallback: still place the call if the tag is blocked or slow to respond
-      setTimeout(callback, 1000);
-      return false;
-    }
-    document.addEventListener('click', function (e) {
-      var link = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
-      if (!link || e.defaultPrevented || typeof gtag_report_conversion !== 'function') { return; }
-      e.preventDefault();
-      gtag_report_conversion(link.getAttribute('href'));
-    });
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gas Fireplace Repair Richmond Hill, ON | TSSA G2 Technician – AXII Home Comfort</title>
