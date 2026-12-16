@@ -246,31 +246,6 @@ a {
   margin-bottom: 18px;
 }
 
-/* Pricing callout shown above the service request form fields */
-.form-card .pricing-callout {
-  background: #fff7ed;
-  border: 1px solid #fed7aa;
-  border-left: 4px solid var(--fire-orange);
-  border-radius: 8px;
-  padding: 10px 14px;
-  margin: -6px 0 16px;
-  overflow-wrap: break-word;
-}
-
-.form-card .pricing-callout p {
-  margin: 0;
-  font-size: 0.86rem;
-  line-height: 1.45;
-  color: var(--text-muted);
-}
-
-.form-card .pricing-callout p.pricing-callout-main {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--bg-dark);
-  margin-bottom: 3px;
-}
-
 .form-group {
   margin-bottom: 14px;
 }
