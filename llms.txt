@@ -1,11 +1,12 @@
 # AXII Home Comfort
 
-> TSSA-Licensed G2 Gas Technician and Fully Insured Residential Heating Contractor specializing in Gas Fireplace Maintenance & Repair, Gas Pool Heater Service & Repair, Enbridge Red Tag Clearances, Tankless Water Heaters, and Gas Leak Repairs across Simcoe County, York Region, and the Greater Toronto Area (Ontario, Canada).
+> TSSA-Licensed G2 Gas Technician and Fully Insured Residential Heating Contractor specializing in Gas Fireplace Maintenance & Repair, Gas Pool Heater Service & Repair, Enbridge Red Tag Clearances, Residential Gas Furnace Repairs, Tankless Water Heaters, and Gas Leak Repairs across Simcoe County, York Region, and the Greater Toronto Area (Ontario, Canada).
 
 ## Core Services
 - **Gas Fireplace Maintenance & Repair:** Annual safety tune-ups, pilot light, thermopile, thermocouple, and igniter repairs, gas valve, control module, and wall switch troubleshooting, burner cleaning, glass gasket inspection, ember bed refresh, and carbon monoxide (CO) and combustion safety testing.
 - **Gas Pool Heater Service & Repair:** Diagnostics and repair for natural gas and propane pool heaters (Hayward, Pentair, Raypak, Jandy, Sta-Rite), ignition failures, pressure switches, thermal regulators, header, manifold, and heat exchanger diagnostics, gas pressure checks, and spring startup safety inspections.
 - **Enbridge Red Tag Clearances:** Inspection, TSSA B149.1 code-compliant repair, pressure testing, and clearance of Enbridge Gas Type A and Type B red tags.
+- **Residential Gas Furnace Diagnostics & Repair:** No-heat calls, failed hot surface igniters, flame sensors, pressure switch faults, gas valve replacements, limit switches, and TSSA B149.1 safety and carbon monoxide (CO) checks.
 - **Tankless Water Heater Service:** Maintenance, descaling/flushing, ignition and sensor diagnostics, and fault repair.
 - **Gas Leak Detection & Repair:** Residential gas piping leak detection, pressure testing, and B149.1 code-compliant pipe repairs.
 
