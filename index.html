@@ -46,6 +46,49 @@
       font-size: 0.92rem;
       color: #ea580c;
     }
+
+    /* Direct fireplace hero background (no full-section overlay or pseudo-element veil) */
+    section.hero {
+      position: relative;
+      background-image: url('/images/fireplace-background.png');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: transparent;
+    }
+
+    section.hero::before,
+    section.hero::after {
+      content: none;
+      display: none;
+    }
+
+    .hero-copy-panel {
+      background-color: rgba(15, 23, 36, 0.50);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      padding: 24px 28px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    section.hero .form-card {
+      background-color: rgba(15, 23, 36, 0.50);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      border-radius: 14px;
+      color: #ffffff;
+    }
+
+    section.hero .form-card input,
+    section.hero .form-card select,
+    section.hero .form-card textarea {
+      background-color: rgba(255, 255, 255, 0.88);
+      color: #111827;
+    }
   </style>
 
   <!-- Structured Data for Search Engines & AI Agents -->
@@ -189,7 +232,7 @@
   <!-- Hero + Lead Capture Form -->
   <section class="hero">
     <div class="container hero-grid">
-      <div>
+      <div class="hero-copy-panel">
         <div class="trust-pill">TSSA-Licensed G2 Technician &bull; Fully Insured</div>
         <h1><span>Gas Fireplace &amp; Pool Heater</span> Specialist for Simcoe County, York Region &amp; GTA</h1>
         <p class="lead">
