@@ -36,6 +36,123 @@
       inset: 0;
       z-index: 1;
     }
+
+    /* Direct fireplace hero background (no full-section overlay or pseudo-element veil) */
+    section.hero {
+      position: relative;
+      background-image: url('/images/fireplace-background.png');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: transparent;
+    }
+
+    section.hero::before,
+    section.hero::after {
+      content: none;
+      display: none;
+    }
+
+    /* Hero Text Panel */
+    .hero-copy-panel {
+      background-color: rgba(15, 23, 36, 0.50);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      padding: 24px 28px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Title text (including "Gas Fireplace & Pool Heater" span) set strictly to crisp white */
+    section.hero h1,
+    section.hero h1 span,
+    .hero-copy-panel h1,
+    .hero-copy-panel h1 span {
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    /* 50% Transparent Service Request Form */
+    section.hero .form-card {
+      background-color: rgba(15, 23, 36, 0.50);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      border-radius: 14px;
+      color: #ffffff;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Form title and subtext set to crisp white */
+    section.hero .form-card h2 {
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+      margin-bottom: 6px;
+    }
+
+    section.hero .form-card .form-sub {
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      opacity: 0.95;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+      margin-bottom: 18px;
+    }
+
+    /* Form field labels set to white */
+    section.hero .form-card label {
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      font-weight: 600;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Form inputs kept dark and high-contrast on light background */
+    section.hero .form-card input,
+    section.hero .form-card select,
+    section.hero .form-card textarea {
+      background-color: rgba(255, 255, 255, 0.92);
+      color: #111827;
+      -webkit-text-fill-color: #111827;
+      border: 1px solid #cbd5e1;
+    }
+
+    /* Footer background with readable text overlay */
+    footer.site-footer {
+      position: relative;
+      background-image: url('/images/pool-background.png');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: #0f172a;
+      color: #ffffff;
+    }
+
+    footer.site-footer::before,
+    footer.site-footer::after {
+      content: none;
+      display: none;
+    }
+
+    footer.site-footer .footer-grid {
+      background-color: rgba(15, 23, 36, 0.50);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      padding: 24px 28px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+    }
+
+    footer.site-footer h4,
+    footer.site-footer p,
+    footer.site-footer a {
+      color: #ffffff;
+    }
   </style>
 
   <!-- Structured Data for Search Engines & AI Agents -->
@@ -162,7 +279,7 @@
   <!-- Hero + Lead Capture Form -->
   <section class="hero">
     <div class="container hero-grid">
-      <div>
+      <div class="hero-copy-panel">
         <div class="trust-pill">Serving Richmond Hill &amp; York Region &bull; TSSA-Licensed G2 Technician</div>
         <h1><span>Gas Fireplace &amp; Pool Heater</span> Service in Richmond Hill, ON</h1>
         <p class="lead">
